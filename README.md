@@ -16,7 +16,7 @@ the field, protocol, and cryptographic level — answering three questions:
 
 The hosted service at **[veridrop.app](https://veridrop.app)** is free,
 requires no signup, and never writes API keys to disk in plaintext. To date the community has
-run **179,000+ public detections across 13,800+ relay providers** (as of 2026-11-24), aggregated
+run **215,000+ public detections across 15,200+ relay providers** (as of 2026-12-17), aggregated
 into a Bayesian-weighted public leaderboard, with **~1,500–1,800 daily unique
 visitors**. Supported protocols: Anthropic Messages API, OpenAI Chat
 Completions, and the Gemini OpenAI-compatible API.
@@ -50,10 +50,11 @@ Completions, and the Gemini OpenAI-compatible API.
 
 ## 每月检测数据
 
-最新：**[2026 年 11 月 AI 中转站实测月报](https://canarybyte.github.io/veridrop/reports/2026-11/)**（数据截至 2026-11-24）· [Markdown 版](reports/2026-11.md) · [全部月报](https://canarybyte.github.io/veridrop/)
+最新：**[2026 年 12 月 AI 中转站实测月报](https://canarybyte.github.io/veridrop/reports/2026-12/)**（数据截至 2026-12-17）· [Markdown 版](reports/2026-12.md) · [全部月报](https://canarybyte.github.io/veridrop/)
 
-- 收录 13,856 家 API 中转站，累计 179,839 份公开检测报告，其中 6,136 家有 2 份以上报告、进入排名。
-- 进入排名的站里，中位分 70 分以上的：Claude 80%，OpenAI 98%，Gemini 91%。
+- 收录 15,295 家 API 中转站，累计 215,608 份公开检测报告，其中 6,700 家有 2 份以上报告、进入排名。
+- 进入排名的站里，中位分 70 分以上的：Claude 81%，OpenAI 98%，Gemini 93%。
+- GPT-6.3 Astra 从 12 月 12 日起支持检测，到 17 日已测过 513 家中转站、1,266 份报告。
 - Claude 思维签名检测里有 13% 没有通过；进入排名的 OpenAI 中转站有 14% 至少出现过一次严重问题。
 
 指南：
